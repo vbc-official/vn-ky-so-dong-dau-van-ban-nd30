@@ -1,0 +1,17 @@
+{
+  "name": "vn-ky-so-dong-dau-van-ban-nd30",
+  "displayName": "Quy chuẩn Ký số Tổ chức, Vị trí Hiển thị Chữ ký số và Con dấu trên Văn bản Điện tử NĐ 30/2020/NĐ-CP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-ky-so-dong-dau-van-ban-nd30",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy chuẩn Ký số Tổ chức, Vị trí Hiển thị Chữ ký số và Con dấu trên Văn bản Điện tử NĐ 30/2020/NĐ-CP - kỹ thuật ký số của người có thẩm quyền và ký số | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-ky-so-dong-dau-van-ban-nd30 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-ky-so-dong-dau-van-ban-nd30"
+  ]
+}
